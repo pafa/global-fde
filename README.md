@@ -1,4 +1,7 @@
-![《全球FDE实战》封面：从概念的早期记录到全球行业现场](assets/cover.png)
+<p><picture>
+  <source type="image/webp" srcset="assets/cover.webp">
+  <img src="assets/cover.png" width="1536" height="1024" fetchpriority="high" alt="《全球FDE实战》封面：从概念的早期记录到全球行业现场">
+</picture></p>
 
 # 全球FDE实战
 
@@ -37,7 +40,7 @@ FDE（Forward Deployed Engineer，前线部署工程师）走进的，正是技�
 
 ## 关于资料与案例
 
-当前为 **2026年12月修订候选**，资料截止 **2026-12-26**，包含序章、54 个主题章节、结语和阅读索引。各章保留来源链接与关键日期，区分同期记录、当事人回忆、公司陈述、研究判断和教学示例；案例未公开的成本、效果与细节，保留其可知范围。
+当前为 **2026年12月修订版**，资料截止 **2026-12-26**，包含序章、54 个主题章节、结语和阅读索引。各章保留来源链接与关键日期，区分同期记录、当事人回忆、公司陈述、研究判断和教学示例；案例未公开的成本、效果与细节，保留其可知范围。
 
 书中分别辨认明确自称 FDE 的实践、可证明的相似交付方式与相关 AI 应用，并把宣布、试点、上线和经营结果分开讨论。欢迎补充新材料、指出错漏或提出不同解释，让这本书持续修订。
 
@@ -140,4 +143,4 @@ FDE（Forward Deployed Engineer，前线部署工程师）走进的，正是技�
 
 © 2026 PAFA 与本书贡献者。原创书稿、教学图和教学附件采用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans)：允许分享、改编和商业使用，须适当署名、提供许可链接、注明修改，并以相同许可分享改编作品。完整条款见 [LICENSE](LICENSE)。书中引述的第三方材料及商标仍归原权利人，不因收录而改变其许可。
 
-推荐署名：PAFA 与贡献者，《全球FDE实战》，2026年12月修订候选，https://github.com/pafa/global-fde ，CC BY-SA 4.0；改编时另注明修改。
+推荐署名：PAFA 与贡献者，《全球FDE实战》，2026年12月修订版，https://github.com/pafa/global-fde ，CC BY-SA 4.0；改编时另注明修改。
